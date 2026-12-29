@@ -11,11 +11,8 @@
 <details>
 <summary>点击这里查看其他界面和功能预览</summary>
 <img width="2560" height="1600" alt="wikipedia" src="https://github.com/user-attachments/assets/0d7cac43-803a-4117-94ed-636ff86e53d0" />
-<img width="2560" height="1600" alt="eye" src="https://github.com/user-attachments/assets/3c04091c-a2d2-48f0-bd08-a5840fa52819" />
 <img width="2560" height="1600" alt="reddit" src="https://github.com/user-attachments/assets/4940cb21-2e07-4c9f-8265-553c42a62b67" />
 <img width="2560" height="1600" alt="google" src="https://github.com/user-attachments/assets/bb87489a-8020-43aa-be9e-19c46b1513df" />
-<img width="2560" height="1600" alt="eye3" src="https://github.com/user-attachments/assets/eebc83d2-40c4-4a2d-9b00-06635be63f3b" />
-<img width="2560" height="1600" alt="eye1" src="https://github.com/user-attachments/assets/6d050db3-ae29-42ae-8721-040fe12b68e5" />
 <img width="2560" height="1600" alt="chatgpt02" src="https://github.com/user-attachments/assets/b815736d-311a-4c36-8651-ea0c8ee6831b" />
 <img width="2560" height="1600" alt="chatgpt" src="https://github.com/user-attachments/assets/2ce2c5ad-11a1-4417-bb82-b50f7fc65ac0" />
 </details>
@@ -33,6 +30,7 @@
 
 - [Chrome 应用商店](https://chromewebstore.google.com/detail/%E5%A4%9A%E5%BD%A9%E8%83%8C%E6%99%AF/kjdglnecpmkeokdeboehpaajdddhommg)
 - [Microsoft Edge 应用商店](https://microsoftedge.microsoft.com/addons/detail/pndeoniljijhiemfdogejkhmbggpognj)
+- [Firefox](https://addons.mozilla.org/zh-CN/firefox/addon/colorful-background)
 
 ## 使用方法
 
@@ -48,4 +46,4 @@
 
 ## 赞助
 
-If you like my work, please [Sponsor me ❤️](https://www.paypal.com/paypalme/yxuiang/5); it would be a great help to me.
+If you like my work, please [Sponsor me ❤️](https://ext-colorful.github.io/donate.html); it would be a great help to me.
