@@ -28,9 +28,9 @@
 
 您可以通过以下链接安装多彩背景扩展：
 
-- [Chrome 应用商店](https://chromewebstore.google.com/detail/%E5%A4%9A%E5%BD%A9%E8%83%8C%E6%99%AF/kjdglnecpmkeokdeboehpaajdddhommg)
-- [Microsoft Edge 应用商店](https://microsoftedge.microsoft.com/addons/detail/pndeoniljijhiemfdogejkhmbggpognj)
-- [Firefox](https://addons.mozilla.org/zh-CN/firefox/addon/colorful-background)
+- [Chrome 扩展商店](https://chromewebstore.google.com/detail/%E5%A4%9A%E5%BD%A9%E8%83%8C%E6%99%AF/kjdglnecpmkeokdeboehpaajdddhommg)
+- [Microsoft Edge 扩展商店](https://microsoftedge.microsoft.com/addons/detail/pndeoniljijhiemfdogejkhmbggpognj)
+- [Firefox 扩展商店](https://addons.mozilla.org/zh-CN/firefox/addon/colorful-background)
 
 ## 使用方法
 
